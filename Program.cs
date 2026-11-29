@@ -23,3 +23,4 @@ else
     Console.WriteLine("Tasapeli!");
 }
 Console.WriteLine("Kiitos pelaamisesta!");
+Console.WriteLine("====================");
