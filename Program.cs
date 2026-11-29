@@ -1,6 +1,6 @@
 ﻿Random random = new Random();
 
-Console.WriteLine("Tervetuloa C#-noppapeliin!");
+Console.WriteLine("Tervetuloa suureen C#-noppapeliin!");
 Console.WriteLine("Paina Enter heittaaksesi noppaa.");
 Console.ReadLine();
 
@@ -22,4 +22,3 @@ else
 {
     Console.WriteLine("Tasapeli!");
 }
-
