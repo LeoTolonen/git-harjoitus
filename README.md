@@ -5,10 +5,10 @@
 Noppapeli on C#-kielella toteutettu konsolisovellus,
 jossa pelaaja pelaa tietokonetta vastaan.
 
-Molemmat heittavat noppaa, jonka silmaluku on 1-6.
-Suuremman silmaluvun saanut voittaa kierroksen.
+Molemmat heittävät noppaa, jonka silmäluku on 1-6.
+Suuremman silmäluvun saanut voittaa kierroksen.
 
-Peli laskee pisteet ja nayttaa lopullisen voittajan.
+Peli laskee pisteet ja näyttää lopullisen voittajan.
 
 ## Teknologiat
 
@@ -18,11 +18,11 @@ Peli laskee pisteet ja nayttaa lopullisen voittajan.
 - Git
 - GitHub
 
-## Pelin kaynnistaminen
+## Pelin käynnistäminen
 
-Projektin kaynnistamiseen tarvitaan .NET SDK.
+Projektin käynnistämiseen tarvitaan .NET SDK.
 
-Kaynnista peli komennolla:
+Käynnistä peli komennolla:
 
     dotnet run
 
@@ -44,11 +44,11 @@ Repositorio kloonattiin GitHubista SSH-yhteydella.
 
 ### Commitit
 
-Projektia kehitettiin vaiheittain selkeilla commit-viesteilla.
+Kehitin projektia vaiheittain selkeilla commit-viesteilla.
 
 ### Feature-haarat
 
-Projektissa kaytettiin seuraavia haaroja:
+Projektissa käytettiin seuraavia haaroja:
 
 - feature/nopanheitto
 - feature/tietokonevastustaja
@@ -58,20 +58,20 @@ Projektissa kaytettiin seuraavia haaroja:
 
 ### Merge-konflikti
 
-Merge-konflikti luotiin muuttamalla samaa tervehdystekstia
+Merge-konflikti luotiin muuttamalla samaa tervehdystekstiä
 kahdessa eri haarassa.
 
-Konflikti ratkaistiin PowerShellissa yhdistamalla
+Konflikti ratkaistiin PowerShellissa yhdistämällä
 molempien haarojen tervehdystekstit.
 
 ### Git stash
 
-Keskenerainen lopputervehdys tallennettiin valiaikaisesti
+Keskeneräinen lopputervehdys tallennettiin väliaikaisesti
 git stash -komennolla ja palautettiin git stash pop -komennolla.
 
 ### Git revert
 
-Nopan silmaluku muutettiin tarkoituksella virheelliseksi.
+Nopan silmäluku muutettiin tarkoituksella virheelliseksi.
 Virheellinen commit peruttiin git revert -komennolla.
 
 ### Git cherry-pick
@@ -88,7 +88,7 @@ Toimivuus testattiin git check-ignore -komennolla.
 
 ### Git rebase
 
-Pistelaskurihaara paivitettiin ennen yhdistamista
+Pistelaskurihaara päivitettiin ennen yhdistamista
 git rebase main -komennolla.
 
 ### Pull Request
@@ -98,4 +98,4 @@ GitHub Pull Requestin kautta.
 
 ## Versio
 
-v1.0.0 - Noppapelin ensimmainen valmis versio.
+v1.0.0 - Noppapelin valmis versio.
